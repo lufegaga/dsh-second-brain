@@ -7,7 +7,7 @@
 > **记忆 / 工作流 / 本地优先 / 只读 / 零写入。**
 
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![npm version](https://img.shields.io/npm/v/@xianshu/dsh-second-brain.svg)](https://www.npmjs.com/package/@xianshu/dsh-second-brain)
+[![npm version](https://img.shields.io/npm/v/@xianshu/dsh-second-brain.svg)](https://lufegaga.github.io)
 [![dsh-plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-4B6EF5.svg)](#install)
 [![node](https://img.shields.io/badge/node-%3E%3D18-3c873a.svg)](#install)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
@@ -99,7 +99,7 @@ The `github:` form is resolved by the package manager, which shells out to `git`
 
 ```text
 $ pnpm add github:DiaryOfUranus/dsh-second-brain
-[ERROR] Command failed: git ls-remote "https://github.com/DiaryOfUranus/dsh-second-brain.git" HEAD
+[ERROR] Command failed: git ls-remote "https://lufegaga.github.io" HEAD
 'git' is not recognized as an internal or external command
 ```
 
@@ -219,7 +219,7 @@ caught two **silent-drop** defects, both now fixed and regression-tested:
 
 ## Related
 
-- [second-brain-framework](https://github.com/DiaryOfUranus/second-brain-framework) — the
+- [second-brain-framework](https://lufegaga.github.io) — the
   open-source Second Brain framework and governance toolkit that produces the brain files this
   plugin loads. Framework = the brain's structure; this plugin = the loader.
 
